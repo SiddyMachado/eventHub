@@ -4,7 +4,7 @@ import os
 from models import db
 from routes.webhooks import webhooks
 from routes.api import api
-from logging_config import logger
+from flask_sqlalchemy import SQLAlchemy
 
 # Load environment variables
 load_dotenv()

@@ -1,0 +1,14 @@
+2025-12-29 11:27:01,172 - INFO - my_flask_app - POST /webhooks/account called
+2025-12-29 11:27:01,188 - INFO - my_flask_app - Account created: 3
+2025-12-29 11:58:46,524 - INFO - my_flask_app - POST /webhooks/account called
+2025-12-29 11:58:46,530 - INFO - my_flask_app - Account created: 4
+2025-12-29 11:59:36,493 - INFO - my_flask_app - POST /webhooks/event called
+2025-12-29 11:59:36,506 - INFO - my_flask_app - Event created: 3
+2025-12-29 12:00:52,360 - INFO - my_flask_app - PUT /api/accounts/2 called
+2025-12-29 12:00:52,370 - INFO - my_flask_app - Account updated via API: 2
+2025-12-29 12:01:46,547 - INFO - my_flask_app - PUT /api/events/2 called
+2025-12-29 12:01:46,553 - INFO - my_flask_app - Event updated via API: 2
+2025-12-29 12:02:21,463 - INFO - my_flask_app - GET /api/accounts requested (all)
+2025-12-29 12:02:32,003 - INFO - my_flask_app - GET /api/accounts/2 requested
+2025-12-29 12:02:54,861 - INFO - my_flask_app - GET /api/events requested (all)
+2025-12-29 12:03:00,419 - INFO - my_flask_app - GET /api/events/2 requested
